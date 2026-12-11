@@ -1,0 +1,1 @@
+(\xs : [Int] -> head xs + 1) (5 :: nil[Int])
